@@ -1,0 +1,338 @@
+.hero {
+  position: relative;
+  padding-top: calc(var(--nav-height) + clamp(2.8rem, 5.5vw, 4.8rem));
+  padding-bottom: clamp(3.5rem, 6vw, 5.5rem);
+  background:
+    radial-gradient(58% 62% at 82% 6%, rgba(255, 145, 0, 0.16), transparent 68%),
+    radial-gradient(42% 42% at 0% 92%, rgba(61, 90, 40, 0.09), transparent 72%),
+    var(--cream);
+  overflow: clip;
+}
+
+.hero__inner {
+  display: grid;
+  gap: clamp(2.7rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.hero__copy {
+  max-width: 660px;
+}
+
+.hero__eyebrow {
+  animation: hero-up 700ms var(--ease) both;
+}
+
+.hero__title {
+  margin-top: 1.15rem;
+  font-size: clamp(2.1rem, 4.6vw, 3.7rem);
+  line-height: 0.96;
+  letter-spacing: -0.025em;
+}
+
+.hero__title span,
+.hero__title em {
+  display: block;
+  animation: hero-up 800ms var(--ease) both;
+}
+
+.hero__title span:nth-child(1) {
+  animation-delay: 60ms;
+}
+
+.hero__title span:nth-child(2) {
+  animation-delay: 120ms;
+}
+
+.hero__title em {
+  margin-top: 0.2rem;
+  font-family: var(--font-body);
+  font-size: 1.06em;
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+  text-transform: none;
+  color: var(--orange-deep);
+  animation-delay: 180ms;
+}
+
+.hero__lede {
+  max-width: 46ch;
+  margin-top: 1.55rem;
+  font-size: clamp(1.02rem, 1.35vw, 1.18rem);
+  line-height: 1.75;
+  color: var(--brown-soft);
+  animation: hero-up 800ms var(--ease) 250ms both;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 2rem;
+  animation: hero-up 800ms var(--ease) 330ms both;
+}
+
+.hero__trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.4rem;
+  margin-top: 2.1rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--line);
+  animation: hero-up 800ms var(--ease) 410ms both;
+}
+
+.hero__trust li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-heading);
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+  color: var(--brown-soft);
+}
+
+.hero__trust svg {
+  flex: 0 0 auto;
+  color: var(--orange-deep);
+}
+
+.hero__visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: hero-visual 1000ms var(--ease) 180ms both;
+}
+
+.hero__visual::before {
+  content: '';
+  position: absolute;
+  top: -4%;
+  right: 2%;
+  z-index: 0;
+  width: min(70%, 360px);
+  aspect-ratio: 1;
+  border: 1px solid var(--line-orange);
+  border-radius: 50%;
+}
+
+.hero__frame {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 470px);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: 1px solid rgba(43, 27, 16, 0.13);
+  border-radius: var(--radius-xl);
+  background: var(--cream-soft);
+  box-shadow: var(--shadow-lg);
+}
+
+.hero__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero__award {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 2;
+  box-shadow: var(--shadow-sm);
+}
+
+.hero__stamp {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 94px;
+  height: 94px;
+  border: 1px solid rgba(255, 241, 222, 0.65);
+  border-radius: 50%;
+  background: rgba(43, 27, 16, 0.72);
+  color: var(--cream);
+  text-align: center;
+  text-transform: uppercase;
+  transform: rotate(-7deg);
+  backdrop-filter: blur(6px);
+}
+
+.hero__stamp span {
+  font-family: var(--font-heading);
+  font-size: 0.46rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.hero__stamp strong {
+  margin-block: 0.22rem;
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.hero__price {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: flex-start;
+  min-width: 172px;
+  margin-top: -1.6rem;
+  margin-left: clamp(-0.2rem, 1.8vw, 1.6rem);
+  padding: 0.9rem 1.2rem 1rem;
+  border: 1px solid var(--line-orange);
+  border-radius: var(--radius-md);
+  background: var(--cream-soft);
+  box-shadow: var(--shadow-md);
+  transform: rotate(-2deg);
+}
+
+.hero__price-label {
+  font-family: var(--font-heading);
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--orange-ink);
+}
+
+.hero__price strong {
+  margin-block: 0.12rem;
+  font-family: var(--font-heading);
+  font-size: 1.85rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--brown);
+}
+
+.hero__price-serves {
+  font-size: 0.72rem;
+  font-style: italic;
+  color: var(--brown-soft);
+}
+
+@keyframes hero-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes hero-visual {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (min-width: 960px) {
+  .hero__inner {
+    grid-template-columns: 1.02fr 0.98fr;
+    gap: clamp(2rem, 4vw, 4.5rem);
+  }
+
+  .hero__visual {
+    align-items: flex-end;
+  }
+
+  .hero__frame {
+    width: min(100%, 490px);
+  }
+
+  .hero__price {
+    margin-top: -2.1rem;
+    margin-left: -1.2rem;
+  }
+}
+
+@media (max-width: 959px) {
+  .hero {
+    padding-top: calc(var(--nav-height) + 2.6rem);
+  }
+
+  .hero__copy {
+    max-width: 640px;
+  }
+
+  .hero__visual {
+    width: min(100%, 460px);
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero {
+    padding-top: calc(var(--nav-height) + 2rem);
+    padding-bottom: 3.6rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .hero__trust {
+    gap: 0.55rem 1rem;
+  }
+
+  .hero__trust li {
+    font-size: 0.61rem;
+  }
+
+  .hero__frame {
+    aspect-ratio: 5 / 6;
+  }
+
+  .hero__award {
+    top: 0.75rem;
+    left: 0.75rem;
+    max-width: calc(100% - 1.5rem);
+    white-space: normal;
+    font-size: 0.56rem;
+    line-height: 1.35;
+  }
+
+  .hero__stamp {
+    width: 78px;
+    height: 78px;
+    right: 0.75rem;
+    bottom: 0.75rem;
+  }
+
+  .hero__price {
+    min-width: 152px;
+    margin-left: 0.75rem;
+    padding: 0.8rem 1rem;
+  }
+
+  .hero__price strong {
+    font-size: 1.6rem;
+  }
+}
