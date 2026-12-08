@@ -9,7 +9,7 @@ export default function Hero() {
     <section id="top" className="hero banig" aria-labelledby="hero-title">
       <div className="container hero__inner">
         <div className="hero__copy">
-          <p className="eyebrow hero__eyebrow">Filipino cafe · Quezon City</p>
+          <p className="eyebrow hero__eyebrow">Sample Website Only · By: Rollie Garcia</p>
 
           <h1 id="hero-title" className="hero__title">
             <span>Lutong Pamana,</span>
