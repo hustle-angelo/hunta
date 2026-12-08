@@ -157,7 +157,7 @@ export default function Footer() {
             © {year} {BRAND.name}. All rights reserved.
           </span>
           <span className="footer__bottom-note">
-            Lutong pamana · cooked to order · Quezon City
+            Lutong pamana · cooked to order · Sample Only
           </span>
           <a href="#top">
             Back to top

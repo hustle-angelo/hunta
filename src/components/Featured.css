@@ -149,7 +149,8 @@
   display: flex;
   flex: 1;
   flex-direction: column;
-  gap: 0.9rem;
+  gap: 2rem;
+  margin-bottom: 1rem;
 }
 
 .set-card {
